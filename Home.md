@@ -1,1 +1,1 @@
-Welcome to the ArcAds wiki!
+# Contributing to ArcAds
