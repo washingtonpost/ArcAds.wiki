@@ -1,0 +1,1 @@
+If you'd like to contribute to the ArcAds project please read the [contribution guide first](https://github.com/washingtonpost/ArcAds/blob/master/CONTRIBUTING.md).
